@@ -10,6 +10,8 @@ At the moment of writing, there are 2 more implementations of TypeId in .NET:
 
 Benchmarks code can be found in [TypeId.Benchmarks/LibraryComparison](https://github.com/firenero/TypeId/tree/main/src/FastIDs.TypeId/TypeId.Benchmarks/LibraryComparison).
 
+The following results were generated from [3e7c6f2](https://github.com/firenero/TypeId/tree/3e7c6f2d9f46bd3e5bf5c62ebb225aecef5e1ae5) commit.
+
 ### ID generation
 In this benchmark, the TypeId is generated `N` times in a loop. 
 
